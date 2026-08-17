@@ -4,7 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ธงชาติไทยด้วย HTML & CSS</title>
-    <link rel="stylesheet" href="style.css">
+    
+    <!-- รวม CSS ไว้ในไฟล์เดียวกันที่นี่ -->
+    <style>
+        /* จัดหน้าให้ธงอยู่ตรงกลางจอ */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f2f5;
+        }
+
+        /* กรอบหลักและเงาของธง */
+        .flag-container {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        /* ขนาดธงสัดส่วนมาตรฐาน */
+        .flag {
+            width: 450px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* กำหนดสัดส่วนแถบสีธงชาติไทย (แดง:ขาว:น้ำเงิน:ขาว:แดง = 1:1:2:1:1) */
+        .stripe {
+            width: 100%;
+        }
+
+        .stripe.red {
+            background-color: #A51D24; /* สีแดงธงชาติไทย */
+            flex: 1;
+        }
+
+        .stripe.white {
+            background-color: #F4F5F7; /* สีขาว */
+            flex: 1;
+        }
+
+        .stripe.blue {
+            background-color: #2D2A4A; /* สีน้ำเงินแก่ */
+            flex: 2; /* แถบสีน้ำเงินมีความหนาเป็น 2 เท่า */
+        }
+    </style>
 </head>
 <body>
 
